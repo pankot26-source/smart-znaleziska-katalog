@@ -12,8 +12,8 @@
 <meta name="description" content="Katalog Smart Znaleziska: wybrane produkty ze zdjęciami i linkami afiliacyjnymi.">
 <title>Smart Znaleziska — Katalog</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23193f32'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23f8f6ee' text-anchor='middle'%3ESZ%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="catalog.css?v=a395cc25e8">
-<script type="module" src="catalog.mjs?v=c83e46cd68"></script>
+<link rel="stylesheet" href="catalog.css?v=a1322c4602">
+<script type="module" src="catalog.mjs?v=4794dfd9b1"></script>
 </head>
 <body>
 <div class="shell">
@@ -22,21 +22,18 @@
   </header>
   <main>
     <section class="intro">
-      <div>
-        <p class="eyebrow">Katalog produktów</p>
-        <h1>Znaleziska<br>warte uwagi.</h1>
-        <p class="disclosure"><strong>Reklama · linki afiliacyjne.</strong> Jeśli kupisz przez link, możemy otrzymać prowizję.</p>
-      </div>
-      <div id="hero" class="hero" aria-hidden="true" hidden></div>
+      <h1>Znaleziska warte uwagi</h1>
+      <p class="disclosure"><strong>Reklama · linki afiliacyjne.</strong> Jeśli kupisz przez link, możemy otrzymać prowizję.</p>
     </section>
     <section class="listing" aria-labelledby="heading">
+      <h2 id="heading" class="sr-only">Produkty</h2>
       <div class="list-head">
-        <h2 id="heading">Przeglądaj produkty</h2>
         <label class="search"><span class="sr-only">Szukaj w katalogu</span><input id="search" type="search" placeholder="Szukaj produktu" autocomplete="off" enterkeyhint="search"></label>
       </div>
       <div id="categories" class="categories" role="group" aria-label="Kategorie"></div>
       <p id="status" class="status" role="status">Wczytujemy produkty…</p>
       <section id="products" class="products" aria-label="Produkty"></section>
+      <button id="more" class="more" type="button" hidden>Pokaż więcej</button>
       <noscript>Włącz JavaScript, aby przeglądać katalog.</noscript>
     </section>
   </main>
