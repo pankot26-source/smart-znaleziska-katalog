@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f8f6ee">
+<meta name="apple-mobile-web-app-title" content="Znaleziska">
+<meta name="description" content="Katalog Smart Znaleziska: wybrane produkty ze zdjęciami i linkami afiliacyjnymi.">
+<title>Smart Znaleziska — Katalog</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23193f32'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23f8f6ee' text-anchor='middle'%3ESZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="catalog.css?v=a395cc25e8">
+<script type="module" src="catalog.mjs?v=c83e46cd68"></script>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <a class="brand" href="./"><span class="monogram" aria-hidden="true">SZ</span><span>Smart Znaleziska</span></a>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Katalog produktów</p>
+        <h1>Znaleziska<br>warte uwagi.</h1>
+        <p class="disclosure"><strong>Reklama · linki afiliacyjne.</strong> Jeśli kupisz przez link, możemy otrzymać prowizję.</p>
+      </div>
+      <div id="hero" class="hero" aria-hidden="true" hidden></div>
+    </section>
+    <section class="listing" aria-labelledby="heading">
+      <div class="list-head">
+        <h2 id="heading">Przeglądaj produkty</h2>
+        <label class="search"><span class="sr-only">Szukaj w katalogu</span><input id="search" type="search" placeholder="Szukaj produktu" autocomplete="off" enterkeyhint="search"></label>
+      </div>
+      <div id="categories" class="categories" role="group" aria-label="Kategorie"></div>
+      <p id="status" class="status" role="status">Wczytujemy produkty…</p>
+      <section id="products" class="products" aria-label="Produkty"></section>
+      <noscript>Włącz JavaScript, aby przeglądać katalog.</noscript>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>Smart Znaleziska wybiera produkty samodzielnie. Linki prowadzą do sklepów partnerskich. Aktualną cenę, dostępność i warunki sprawdzisz na karcie produktu w sklepie.</p>
+  </footer>
+</div>
+</body>
+</html>

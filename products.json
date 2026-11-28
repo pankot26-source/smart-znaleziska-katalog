@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "products": {
+  "12101:ankabizuteria.pl/kolczyki-srebrne-z-granatami-szyk": {
+   "mid": 12101,
+   "store": "AnkaBizuteria.pl",
+   "product": "Srebrne kolczyki Szyk z granatami",
+   "affiliate_deep_link": "https://webep1.com/c/12101/6afab7bc5457a32561fc5176?fid=35cb16a4-886f-40fd-ac21-cb0e9b1eb92a&pid=179-pl&r=aHR0cHM6Ly93d3cuYW5rYWJpenV0ZXJpYS5wbC9rb2xjenlraS1zcmVicm5lLXotZ3JhbmF0YW1pLXN6eWs",
+   "reviewed": {
+    "description": "Ciemna czerwień granatów i srebro na grudniowe okazje. Wkrętki Szyk wykonano ze srebra próby 925. Według karty produktu zawierają granaty i markazyty, a ich długość to 2 cm.",
+    "photo": "photos/4ad8c5c086ce6f57f5dcca95fe4a6e0363d89f3f325f8806949ea9936e0c6e61.jpg",
+    "photo_alt": "Srebrne kolczyki Szyk z granatami",
+    "premium": true
+   }
+  },
+  "12101:ankabizuteria.pl/srebrny-satynowany-komplet-bizuteria-srebrna-sniezynki": {
+   "mid": 12101,
+   "store": "AnkaBizuteria.pl",
+   "product": "Srebrny komplet Śnieżynki",
+   "affiliate_deep_link": "https://webep1.com/c/12101/6afab7bc5457a32561fc5176?fid=35cb16a4-886f-40fd-ac21-cb0e9b1eb92a&pid=7020-pl&r=aHR0cHM6Ly93d3cuYW5rYWJpenV0ZXJpYS5wbC9zcmVicm55LXNhdHlub3dhbnkta29tcGxldC1iaXp1dGVyaWEtc3JlYnJuYS1zbmllenlua2k",
+   "reviewed": {
+    "description": "Pomysł na grudniowy prezent. Komplet Śnieżynki to kolczyki i wisiorek. Według karty produktu średnica kolczyków to 1 cm.",
+    "photo": "photos/08c03cb9ba270f6a23b2db4a3f766160a8b27c4ddc89273b793bb3513fb8f53b.jpg",
+    "photo_alt": "Srebrny komplet Śnieżynki",
+    "premium": true
+   }
+  },
+  "12258:cupandyou.pl/adwentowa.html": {
+   "mid": 12258,
+   "store": "Cup&You",
+   "product": "Herbata czarna Adwentowa",
+   "affiliate_deep_link": "https://webep1.com/c/12258/6afab7bc5457a32561fc5176?fid=686cbcdc-e8ea-48b0-9a94-5581f0142427&pid=adwentowa1H&r=aHR0cHM6Ly9jdXBhbmR5b3UucGwvYWR3ZW50b3dhLmh0bWw",
+   "reviewed": {
+    "description": "Zaparz coś na długi zimowy wieczór. Adwentowa to czarna herbata sypana ze skórką pomarańczy, orzechami i wanilią. Sprawdź pełny skład i wybierz opakowanie na karcie produktu.",
+    "photo": "photos/007b4798511f22ddbe51603a89757d88a6b22a6cf2c3a1f4ce1be6bc110ffe12.jpg",
+    "photo_alt": "Herbata czarna Adwentowa",
+    "premium": true
+   }
+  },
+  "13784:leone.pl/pl/products/torba-treningowa-leone1947-iconic-duffel-bag-niebieska-ac943-3972": {
+   "mid": 13784,
+   "store": "Leone",
+   "product": "Torba treningowa Leone1947 ICONIC DUFFEL BAG Niebieska AC943",
+   "affiliate_deep_link": "https://click.webeh1.com/c/13784/6afab7bc5457a32561fc5176?fid=9bfb1757-f7ab-46c2-a814-602e5cd75092&pid=3972&r=aHR0cHM6Ly9sZW9uZS5wbC9wbC9wcm9kdWN0cy90b3JiYS10cmVuaW5nb3dhLWxlb25lMTk0Ny1pY29uaWMtZHVmZmVsLWJhZy1uaWViaWVza2EtYWM5NDMtMzk3Mi5mZWVkMTAwMDM",
+   "reviewed": {
+    "description": "Spakuj sprzęt na trening. Niebieska torba sportowa Leone1947 Iconic Duffel Bag AC943 ma pojemność 45 l. Według karty produktu wykonano ją w 100% z poliestru 600D, a jej wymiary to 60 × 32 cm.",
+    "photo": "photos/c4ba83623bd7a1cbda43c1ec76004da56f0d7bea09917b399d4c26b6c8ad3834.jpg",
+    "photo_alt": "Torba treningowa Leone1947 ICONIC DUFFEL BAG Niebieska AC943",
+    "premium": true
+   }
+  }
+ }
+}
