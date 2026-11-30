@@ -37,6 +37,18 @@
     "premium": true
    }
   },
+  "12258:cupandyou.pl/malinowe-goji.html": {
+   "mid": 12258,
+   "store": "Cup&You",
+   "product": "MALINOWE GOJI - herbata biała sypana liściasta",
+   "affiliate_deep_link": "https://webep1.com/c/12258/6afab7bc5457a32561fc5176?fid=686cbcdc-e8ea-48b0-9a94-5581f0142427&pid=Malinowegoji19H&r=aHR0cHM6Ly9jdXBhbmR5b3UucGwvbWFsaW5vd2UtZ29qaS5odG1s",
+   "reviewed": {
+    "description": "Szukasz herbacianego prezentu? Malinowe Goji od Cup&You to biała herbata sypana liściasta z owocami goji, malinami i rodzynkami. Masa netto: 100 g.",
+    "photo": "photos/df0543cff0924ad2853b551b00d5510ef8fa130fa517f88f3f1ffe611262329d.jpg",
+    "photo_alt": "MALINOWE GOJI - herbata biała sypana liściasta",
+    "premium": true
+   }
+  },
   "13784:leone.pl/pl/products/torba-treningowa-leone1947-iconic-duffel-bag-niebieska-ac943-3972": {
    "mid": 13784,
    "store": "Leone",
